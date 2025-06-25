@@ -9,3 +9,5 @@ Die-hard fan vs clueless listener: making the prompt valuable for both groups an
 Final Version: "As someone who just discovered the artist X, what are some things that I should know about them as a person, performer, and musician? Given facts that only die-hard fans of X would know, why should I become a fan of them? What qualities should I possess as a X fan? Write in a short, concise paragraph with an excited but professional tone."
 
 Example: https://chatgpt.com/share/e/685c641c-8be0-800e-906e-4593b764b425
+
+Current Implementation: As someone who just discovered the artist Artist X, what is the most interesting and intriguing thing about them? Given facts that only die-hard fans of Artist X would know, why should I become a fan of them? What qualities should I possess as a Artist X fan? Write in a short, concise 50 word paragraph. Play into the mood that Artist X conveys.
