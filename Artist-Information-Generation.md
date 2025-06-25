@@ -11,3 +11,5 @@ Final Version: "As someone who just discovered the artist X, what are some thing
 Example: https://chatgpt.com/share/e/685c641c-8be0-800e-906e-4593b764b425
 
 Current Implementation: As someone who just discovered the artist Artist X, what is the most interesting and intriguing thing about them? Given facts that only die-hard fans of Artist X would know, why should I become a fan of them? What qualities should I possess as a Artist X fan? Write in a short, concise 50 word paragraph. Play into the mood that Artist X conveys.
+
+Example: https://chatgpt.com/c/685c84be-89c0-8000-9281-efa96889854d
