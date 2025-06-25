@@ -1,3 +1,5 @@
 https://github.com/xdjs/MusicNerdResearch/issues/5
 
 Issue: "Given an artist, workshop a prompt that generates a list of producers for the album/song"
+
+"Generate a list of all of the producers that worked with the artist X from the most times on top to the least times on the bottom. State the producer's names and the exact number of times they have collaborated with the artist."
