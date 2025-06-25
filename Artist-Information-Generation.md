@@ -2,7 +2,7 @@ https://github.com/xdjs/MusicNerdResearch/issues/3
 
 Issue: "Given an artist, workshop a prompt that generates information about the artist."
 
-Die-hard fan vs clueless listener
+Die-hard fan vs clueless listener: making the prompt valuable for both groups and the people in between
 
 "As someone who just discovered the artist X, what are some things that I should know about them as a person, performer, and musician? Why should I become a fan of them?"
 
