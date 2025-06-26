@@ -6,8 +6,10 @@ Issue: "Given an artist, workshop a prompt that generates a list of producers an
 
 "Generate a list of producers and songwriters who have collaborated with artist X."
 
-<img width="603" alt="Screenshot 2025-06-26 102237" src="https://github.com/user-attachments/assets/27b5a5f7-480a-4646-9937-2db1c9684b12" />
 Example: 
+
+
+<img width="603" alt="Screenshot 2025-06-26 102237" src="https://github.com/user-attachments/assets/27b5a5f7-480a-4646-9937-2db1c9684b12" />
 
 -----
 Display ideas:
