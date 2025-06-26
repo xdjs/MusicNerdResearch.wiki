@@ -7,7 +7,7 @@ Issue: "Given an artist, workshop a prompt that generates a list of producers fo
 Display ideas:
 1. Visual component: timeline showing past releases, showing collaborators and their roles.
 2. Section called "related via x collaborator," with filters for same producer or same songwriter
-3. Web map showing connections between artists via producers/songwriters. Can click on artists to see their Music Nerd account, can hover over producers/songwriters to see top artists they've worked with.
+3. Web map showing connections between artists via producers/songwriters. Can click on artists to see their Music Nerd account, can hover over producers/songwriters to see top artists they've worked with. 
 
 -----
 Potential links to add:
