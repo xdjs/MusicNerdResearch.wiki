@@ -9,6 +9,7 @@ Display ideas:
 2. Section called "related via x collaborator," with filters for same producer or same songwriter
 3. Web map showing connections between artists via producers/songwriters. Can click on artists to see their Music Nerd account, can hover over producers/songwriters to see top artists they've worked with.
 
+-----
 Links to add?:
 1. Discord channels
 2. Instagram broadcast channels
