@@ -9,3 +9,6 @@ Web Map that connects artists to other artists via their collaborators (producer
 Canva Whiteboard:
 - notes and mock-up:
 https://www.canva.com/design/DAGrehY50SY/PEf3foy0OVSyFcNCg-IKBg/view?utm_content=DAGrehY50SY&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h848c11ad77
+
+
+![image](https://github.com/user-attachments/assets/1418a86f-e3fd-43e7-9e74-19526bff695f)
