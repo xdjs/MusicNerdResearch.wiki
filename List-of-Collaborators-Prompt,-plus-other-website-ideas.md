@@ -10,7 +10,7 @@ Display ideas:
 3. Web map showing connections between artists via producers/songwriters. Can click on artists to see their Music Nerd account, can hover over producers/songwriters to see top artists they've worked with.
 
 -----
-Links to add?:
+Potential links to add:
 1. Discord channels
 2. Instagram broadcast channels
 3. TicketMaster? - plethora of other platforms
