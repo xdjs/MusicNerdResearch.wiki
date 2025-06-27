@@ -14,3 +14,5 @@ https://www.canva.com/design/DAGrehY50SY/PEf3foy0OVSyFcNCg-IKBg/view?utm_content
 ![image](https://github.com/user-attachments/assets/1418a86f-e3fd-43e7-9e74-19526bff695f)
 
 Replit: https://replit.com/t/music-nerd/repls/Web-Idea-1
+
+![image](https://github.com/user-attachments/assets/127811d1-0f84-4a23-9072-022a59faeceb)
