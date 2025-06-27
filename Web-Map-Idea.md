@@ -15,4 +15,6 @@ https://www.canva.com/design/DAGrehY50SY/PEf3foy0OVSyFcNCg-IKBg/view?utm_content
 
 Replit: https://replit.com/t/music-nerd/repls/Web-Idea-1
 
+DEPLOYED LINK FOR PUBLIC: https://[web-map.replit.app](https://web-map.replit.app/)/
+
 ![image](https://github.com/user-attachments/assets/127811d1-0f84-4a23-9072-022a59faeceb)
