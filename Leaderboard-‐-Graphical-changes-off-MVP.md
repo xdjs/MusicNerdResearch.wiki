@@ -16,9 +16,8 @@ Scrolling down...
 This works with user login
 ![image](https://github.com/user-attachments/assets/1bebf22d-2ab9-42a4-97cd-cf277d16b465)
 
-![image](https://github.com/user-attachments/assets/d8ff3661-6f50-4431-9023-739c3d00d7ce)
-
-
 Default without date range, all time
 if user enters date range, then default to that date range
+
+![image](https://github.com/user-attachments/assets/d8ff3661-6f50-4431-9023-739c3d00d7ce)
 
