@@ -24,3 +24,8 @@ if user enters date range, then default to that date range
 
 ![image](https://github.com/user-attachments/assets/83c65541-0a2a-4d2f-acb6-abca20f4b59b)
 
+Changed from wallet id to guest user, more formatting fixes, single leaderboard with dynamic changes
+![image](https://github.com/user-attachments/assets/76cd9900-ef43-4cac-8fd8-9d63bc5d24bc)
+![image](https://github.com/user-attachments/assets/b9e5d664-f0af-48a4-bc6a-9d98ea4187df)
+
+
