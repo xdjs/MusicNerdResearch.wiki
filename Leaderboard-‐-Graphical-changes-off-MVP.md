@@ -20,6 +20,6 @@ Default without date range, all time
 if user enters date range, then default to that date range
 
 ![image](https://github.com/user-attachments/assets/d8ff3661-6f50-4431-9023-739c3d00d7ce)
-![image](https://github.com/user-attachments/assets/6a0e5436-c436-4491-908a-55dde011d295)
+![image](https://github.com/user-attachments/assets/0110447e-6ff6-47f3-80c0-bb0ad3c8890f)
 
 
