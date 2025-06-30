@@ -1,8 +1,12 @@
+CONTEXT
 Create 1-3 ideas for UI changes
 add stories for each change on backlog
-
+IDEAS
 Pin current user data on top of the leaderboard, have it be pinned when you scroll down
-
 Leaderboard widget
 
 ![image](https://github.com/user-attachments/assets/c816a483-a008-4a03-95f0-1df34fd0852f)
+
+Pin current user data on top of the leaderboard, have it be pinned when you scroll down
+heading for the leaderboard table is also pinned
+![image](https://github.com/user-attachments/assets/676d0c25-a6a2-46c4-9314-5ee589750b4f)
