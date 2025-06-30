@@ -12,3 +12,4 @@ heading for the leaderboard table is also pinned
 ![image](https://github.com/user-attachments/assets/676d0c25-a6a2-46c4-9314-5ee589750b4f)
 Scrolling down...
 ![image](https://github.com/user-attachments/assets/06114a81-6c5d-4b7a-82d8-8c28c8002ad0)
+REMINDER TO SWITCH OFF TEMP DATA FROM MAX USERNAME
