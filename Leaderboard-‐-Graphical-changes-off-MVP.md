@@ -13,3 +13,6 @@ heading for the leaderboard table is also pinned
 Scrolling down...
 ![image](https://github.com/user-attachments/assets/06114a81-6c5d-4b7a-82d8-8c28c8002ad0)
 REMINDER TO SWITCH OFF TEMP DATA FROM MAX USERNAME
+
+Default without date range, all time
+if user enters date range, then default to that date range
