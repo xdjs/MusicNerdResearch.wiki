@@ -28,4 +28,7 @@ Changed from wallet id to guest user, more formatting fixes, single leaderboard 
 ![image](https://github.com/user-attachments/assets/76cd9900-ef43-4cac-8fd8-9d63bc5d24bc)
 ![image](https://github.com/user-attachments/assets/b9e5d664-f0af-48a4-bc6a-9d98ea4187df)
 
+Get rid of duplicate count, dynamic changes
+![image](https://github.com/user-attachments/assets/9a2beaf2-b1af-4075-8ef5-7ec375c881a2)
+
 
