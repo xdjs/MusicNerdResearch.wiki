@@ -22,4 +22,5 @@ if user enters date range, then default to that date range
 ![image](https://github.com/user-attachments/assets/d8ff3661-6f50-4431-9023-739c3d00d7ce)
 ![image](https://github.com/user-attachments/assets/0110447e-6ff6-47f3-80c0-bb0ad3c8890f)
 
+![image](https://github.com/user-attachments/assets/83c65541-0a2a-4d2f-acb6-abca20f4b59b)
 
