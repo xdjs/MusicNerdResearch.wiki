@@ -16,4 +16,15 @@ Current Implementation: As someone who just discovered the artist Artist X, what
 
 Example: https://chatgpt.com/c/685c84be-89c0-8000-9281-efa96889854d
 
+Edited Version (not implemented): 
+
+As someone who just discovered {artist_name}, write a brief, 100-word-maximum biography paragraph. Describe the genre(s) that their music falls into. If known, describe how they entered music and where they are now. Include interesting general trivia that a moderate fan might know, such as if they have a unique lyrical/writing style or production process. Also explain why someone might relate to their music or find it enjoyable. Avoid sentences that contain excessive descriptions and adjective use that lack actual descriptive substance.  
+
+Here are a few requirements that you MUST adhere to:
+- Treat this prompt as an outline, not a bullet list. Respond in a natural way, as if you were a human writing a brief biography paragraph.
+- Ensure that you do not write any redundant descriptions or topic points.
+- Do not use metaphors.
+- The trivia that you include should ideally be something applicable to a majority of their music.
+- If you cannot find information on the artist, do not attempt to supplicate your response with fabricated information. Your response does not need to hit the 100-word maximum.
+
 
