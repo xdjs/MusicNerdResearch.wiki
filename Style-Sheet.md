@@ -1,0 +1,11 @@
+Music Nerd Pink: #ff9ce3
+
+Home Page Dark Lavender: #9b83a0
+
+Home Page Light Lavender: #c6bfc7
+
+Box Fade Out Gray: #f3f4f6
+ 
+Add Artist Teal: #2ad4fc
+
+NFT Login Pink: #ef95ff
