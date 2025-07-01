@@ -1,3 +1,8 @@
+TYPOGRAPHY
+Inter Bold
+
+HEX CODES
+
 Music Nerd Pink: #ff9ce3
 
 Home Page Dark Lavender: #9b83a0
