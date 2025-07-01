@@ -4,3 +4,5 @@
 Cloning repo from fork >:o
 
 Artist map error: searching for the same artist creates a new map every time
+
+Logo changes not saved, just a mockup
