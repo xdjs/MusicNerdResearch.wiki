@@ -7,10 +7,6 @@ Issue: 'Research Canned Prompts"
 Surprise me! 🎲 -> Generate a fun fact about this artist that would be interesting to both new fans and superfans.
 Prompt: "Generate a random fun fact about the artist (Artist Name) that would be interesting to both new fans and superfans. This should not be a well-known fact."
 
-Spill the tea! ☕-> Recent news/gossip/controversy about the artist - maybe about their relationships.
-Prompt: "Generate one concise paragraph about the artist (Artist Name) and their most recent news/controversy/relationships/gossip."
-
-
 Lore drop! 📖-> childhood/reasons why they started music/backstory
 Prompt: "Generate one concise paragraph about the artist (Artist Name) and their childhood/early life, as well as their reasons/motivations for getting into music."
 
@@ -19,4 +15,16 @@ Prompt: "Generate one concise paragraph about the artist (Artist Name)'s process
 
 Activity 👀-> recent things they've released/done/said to the public - based on any social posts - what they've been up to lately
 Prompt: "Generate one concise paragraph about the artist (Artist Name)'s recent news, announcements, and releases. Based on their posts on social media, write about what they have been up to lately. Write this in a singular SHORT and CONCISE paragraph."
+
+
+
+
+
+
+
+---
+
+unused: Spill the tea! ☕-> Recent news/gossip/controversy about the artist - maybe about their relationships.
+Prompt: "Generate one concise paragraph about the artist (Artist Name) and their most recent news/controversy/relationships/gossip."
+
 
