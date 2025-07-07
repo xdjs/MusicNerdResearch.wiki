@@ -12,7 +12,7 @@ Prompt: "Generate one concise paragraph about the artist (Artist Name) and their
 
 
 Lore drop! 📖-> childhood/reasons why they started music/backstory
-
+Prompt: "Generate one concise paragraph about the artist (Artist Name) and their childhood/early life, as well as their reasons/motivations for getting into music."
 
 Behind the Scenes 🎬 -> abt their process
 
