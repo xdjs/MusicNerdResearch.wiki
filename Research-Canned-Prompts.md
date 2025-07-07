@@ -5,16 +5,16 @@ Issue: 'Research Canned Prompts"
 
 
 Surprise me! 🎲 -> Generate a fun fact about this artist that would be interesting to both new fans and superfans.
-Prompt: "Generate a random fun fact about the artist (Artist Name) that would be interesting to both new fans and superfans. This should not be a well-known fact. Do not make up false information or give information about other people with similar names."
+Prompt: "Generate a random fun fact about the artist (Artist Name) that would be interesting to both new fans and superfans. This should not be a well-known fact. Do not provide or make up any false information."
 
 Lore drop! 📖-> childhood/reasons why they started music/backstory
-Prompt: "Generate one concise paragraph about the artist (Artist Name) and their childhood/early life, as well as their reasons/motivations for getting into music."
+Prompt: "Generate one concise paragraph about the artist (Artist Name) and their childhood/early life, as well as their reasons/motivations for getting into music. Do not provide or make up any false information."
 
 Behind the Scenes 🎬 -> abt their process
-Prompt: "Generate one concise paragraph about the artist (Artist Name)'s process for making music, what roles they execute (ex: singer, producer, and songwriter), and how they get their inspiration for making music. Make sure you include their process for writing, producing, and creating their music."
+Prompt: "Generate one concise paragraph about the artist (Artist Name)'s process for making music, what roles they execute (ex: singer, producer, and songwriter), and how they get their inspiration for making music. Make sure you include their process for writing, producing, and creating their music. Do not provide or make up any false information."
 
 Activity 👀-> recent things they've released/done/said to the public - based on any social posts - what they've been up to lately
-Prompt: "Generate one concise paragraph about the artist (Artist Name)'s recent news, announcements, and releases. Based on their posts on social media, write about what they have been up to lately. Write this in a singular SHORT and CONCISE paragraph."
+Prompt: "Generate one concise paragraph about the artist (Artist Name)'s recent news, announcements, and releases. Based on their posts on social media, write about what they have been up to lately. Write this in a singular, SHORT, and CONCISE paragraph. Do not provide or make up any false information."
 
 
 
