@@ -17,7 +17,7 @@ Activity 👀-> recent things they've released/done/said to the public - based o
 Prompt: "Generate one concise paragraph about the artist (Artist Name)'s recent news, announcements, and releases. Based on their posts on social media, write about what they have been up to lately. Write this in a singular, SHORT, and CONCISE paragraph. Do not provide or make up any false information."
 
 
-
+* can edit word range and tone of writing
 
 
 
