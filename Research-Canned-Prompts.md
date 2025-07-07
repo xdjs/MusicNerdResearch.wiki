@@ -5,7 +5,7 @@ Issue: 'Research Canned Prompts"
 
 
 Surprise me! 🎲 -> Generate a fun fact about this artist that would be interesting to both new fans and superfans.
-
+Prompt: "Generate a random fun fact about the artist (Artist Name) that would be interesting to both new fans and superfans."
 
 Spill the tea! ☕-> Recent news/gossip/controversy about the artist - maybe about their relationships.
 Prompt: "Generate one concise paragraph about the artist (Artist Name) and their most recent news/controversy/relationships/gossip."
