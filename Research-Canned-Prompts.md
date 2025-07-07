@@ -5,7 +5,7 @@ Issue: 'Research Canned Prompts"
 
 
 Surprise me! 🎲 -> Generate a fun fact about this artist that would be interesting to both new fans and superfans.
-Prompt: "Generate a random fun fact about the artist (Artist Name) that would be interesting to both new fans and superfans. This should not be a well-known fact."
+Prompt: "Generate a random fun fact about the artist (Artist Name) that would be interesting to both new fans and superfans. This should not be a well-known fact. Do not make up false information or give information about other people with similar names."
 
 Lore drop! 📖-> childhood/reasons why they started music/backstory
 Prompt: "Generate one concise paragraph about the artist (Artist Name) and their childhood/early life, as well as their reasons/motivations for getting into music."
