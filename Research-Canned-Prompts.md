@@ -4,13 +4,13 @@ Issue: 'Research Canned Prompts"
 
 
 
-Surprise me! -> Generate a fun fact about this artist that would be interesting to both new fans and superfans.
+Surprise me! 🎲 -> Generate a fun fact about this artist that would be interesting to both new fans and superfans.
 
-Spill the tea! -> Recent news/gossip/controversy about the artist - maybe about their relationships.
+Spill the tea! ☕-> Recent news/gossip/controversy about the artist - maybe about their relationships.
 
-Lore drop! -> childhood/reasons why they started music/backstory
+Lore drop! 📖-> childhood/reasons why they started music/backstory
 
-Behind the Scenes 👀 -> abt their process
+Behind the Scenes 🎬 -> abt their process
 
-Activity -> recent things they've released/done/said to the public - based on any socials posts - what they've been up to lately
+Activity 👀-> recent things they've released/done/said to the public - based on any socials posts - what they've been up to lately
 
