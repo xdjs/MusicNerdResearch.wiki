@@ -12,3 +12,5 @@ Lore drop! -> childhood/reasons why they started music/backstory
 
 Behind the Scenes 👀 -> abt their process
 
+Activity -> recent things they've released/done/said to the public - based on any socials posts - what they've been up to lately
+
