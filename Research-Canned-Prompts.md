@@ -8,7 +8,6 @@ Surprise me! 🎲 -> Generate a fun fact about this artist that would be interes
 
 
 Spill the tea! ☕-> Recent news/gossip/controversy about the artist - maybe about their relationships.
-
 Prompt: "Generate one concise paragraph about the artist (Artist Name) and their most recent news/controversy/relationships/gossip."
 
 
