@@ -32,4 +32,5 @@ Flow,
 Nexus,
 Connectionode,
 Musicianode,
-Musicianetwork
+Musicianetwork,
+Musiconnect
