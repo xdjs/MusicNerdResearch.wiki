@@ -17,6 +17,5 @@ Backstage Map
 HiddenCredits
 Map The Tracks
 Trace It Back
-Guestlist
 Trace the Track
 Tracktion
