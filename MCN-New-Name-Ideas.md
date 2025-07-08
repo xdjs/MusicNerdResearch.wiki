@@ -19,6 +19,4 @@ Map The Tracks,
 Trace It Back,
 Trace the Track,
 Tracktion,
-Tangle,
-Vine
-Ripple
+Tangle
