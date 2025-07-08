@@ -30,7 +30,4 @@ Trackline,
 Wavelength,
 Flow,
 Nexus,
-Connectionode,
-Musicianode,
-Musicianetwork,
-Musiconnect
+Connectionode
