@@ -29,3 +29,5 @@ Sonar,
 Trackline,
 Wavelength,
 Flow,
+Nexus,
+Connectionode
