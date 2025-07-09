@@ -23,8 +23,7 @@ Mockup:
 ![image](https://github.com/user-attachments/assets/74eef715-27e4-468f-a857-9b6c51f0b413)
 
 Mockup (plus Web Map):
-![image](https://github.com/user-attachments/assets/850cfac0-38f7-4716-ae0c-483d1174e0c8)
-
+![image](https://github.com/user-attachments/assets/a55a5733-8d24-4dfc-b53d-6231353ce7b9)
 
 ---
 
