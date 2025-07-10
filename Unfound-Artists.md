@@ -7,6 +7,7 @@ sfeerbeer
 O. Cas 
 v i v
 Sandy Mental
+Mumbo Jumbo / https://open.spotify.com/artist/3eFWkD6LdFbCIJ58jQaMyH
 
 CAN'T FIND ON SUPERCOLLECTOR
 Andy Smith,
