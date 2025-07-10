@@ -5,8 +5,9 @@ Winnerelo
 WITHOUT YOUTUBE
 Laure-l / @laure_l_music_jp Instagram
 sfeerbeer / @sfeerbeermusic Instagram
+O. Cas / Instagram deactivated
 
-CAN'T FIND
+CAN'T FIND ON SUPERCOLLECTOR
 Andy Smith,
 Nicholas Pacheco,
 Benstar,
