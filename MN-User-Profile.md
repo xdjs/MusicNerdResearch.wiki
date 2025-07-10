@@ -1,3 +1,2 @@
-integrate notifications
+integrate notifications like the new badge
 
-home page integration: recent artists added, recent collectors added, top contributors?
