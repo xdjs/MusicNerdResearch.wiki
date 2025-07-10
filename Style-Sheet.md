@@ -1,5 +1,5 @@
 TYPOGRAPHY
-Inter Bold
+Inter UI, Inter Bold
 
 HEX CODES
 
