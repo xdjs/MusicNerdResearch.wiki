@@ -2,10 +2,10 @@ WITHOUT SPOTIFY
 Winnerelo
 
 WITHOUT YOUTUBE
-Laure-l / @laure_l_music_jp Instagram
-sfeerbeer / @sfeerbeermusic Instagram
-O. Cas / Instagram deactivated
-v i v / https://www.instagram.com/vivifymusic
+Laure-l
+sfeerbeer 
+O. Cas 
+v i v
 
 CAN'T FIND ON SUPERCOLLECTOR
 Andy Smith,
