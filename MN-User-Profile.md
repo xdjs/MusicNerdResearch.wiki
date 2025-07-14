@@ -6,3 +6,5 @@ not a social forum
 top 3 favorite artists
 Currently listening to (manually select favorite)
 favorite genre
+
+Click on leaderboard, pick a user
