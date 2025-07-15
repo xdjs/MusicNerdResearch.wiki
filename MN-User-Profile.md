@@ -14,3 +14,5 @@ Click on leaderboard, pick a user
 Last 3 artist added/last artist edited
 
 custom users: come back to it... corner cases, mistaken identity
+
+mobile: expand/collapse?
