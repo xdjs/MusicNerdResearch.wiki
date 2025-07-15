@@ -18,3 +18,5 @@ custom users: come back to it... corner cases, mistaken identity
 mobile: expand/collapse?
 
 change UGC to a more colloquial term later on
+
+combine artists and UGC added to one stat
