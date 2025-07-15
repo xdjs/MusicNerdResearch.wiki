@@ -16,3 +16,5 @@ Last 3 artist added/last artist edited
 custom users: come back to it... corner cases, mistaken identity
 
 mobile: expand/collapse?
+
+change UGC to a more colloquial term later on
