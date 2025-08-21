@@ -7,10 +7,14 @@ Issue: 'Research Canned Prompts"
 Surprise me! 🎲 -> Generate a fun fact about this artist that would be interesting to both new fans and superfans.
 Prompt: "Generate a random fun fact about the artist (Artist Name) that would be interesting to both new fans and superfans. This should not be a well-known fact. Do not provide or make up any false information."
 
-NEW PROMPT: "Generate a description about the artist (Artist Name) and their lore. Provide details about their interesting and intriguing backstory or unusual personal history. Avoid flowery language, adhere to a 50-word limit, and do not reference any part of this prompt in your response."
+
 
 Lore drop! 📖-> childhood/reasons why they started music/backstory
 Prompt: "Generate one concise paragraph about the artist (Artist Name) and their childhood/early life, as well as their reasons/motivations for getting into music. Do not provide or make up any false information."
+
+
+NEW PROMPT: "Generate a description about the artist (Artist Name) and their lore. Provide details about their interesting and intriguing backstory or unusual personal history. Avoid flowery language, adhere to a 50-word limit, and do not reference any part of this prompt in your response."
+
 
 Behind the Scenes 🎬 -> abt their process
 Prompt: "Generate one concise paragraph about the artist (Artist Name)'s process for making music, what roles they execute (ex: singer, producer, and songwriter), and how they get their inspiration for making music. Make sure you include their process for writing, producing, and creating their music. Do not provide or make up any false information."
