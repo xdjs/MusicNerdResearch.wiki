@@ -5,7 +5,7 @@ Issue: 'Research Canned Prompts"
 
 
 Surprise me! 🎲 -> Generate a fun fact about this artist that would be interesting to both new fans and superfans.
-Prompt: "Generate a random fun fact about the artist (Artist Name) that would be interesting to both new fans and superfans. This should not be a well-known fact. Do not provide or make up any false information. Avoid any flowery language and limit the description length to 50 words or fewer. Do not reference any part of this prompt in your response."
+NEW PROMPT: "Generate a random fun fact about the artist (Artist Name) that would be interesting to both new fans and superfans. This should not be a well-known fact. Do not provide or make up any false information. Avoid any flowery language and limit the description length to 50 words or fewer. Do not reference any part of this prompt in your response."
 
 
 Lore drop! 📖-> childhood/reasons why they started music/backstory
